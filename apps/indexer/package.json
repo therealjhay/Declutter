@@ -1,0 +1,14 @@
+{
+  "name": "@declutter/indexer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --enable-source-maps dist/apps/indexer/src/seed.js",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@declutter/shared": "0.1.0"
+  }
+}
